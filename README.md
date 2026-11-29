@@ -24,8 +24,8 @@
 - **Hata Yönetimi:** Eksik veya bozuk JSON dosyası durumlarında `try-catch` bloklarıyla güvenli çalışma sağlanır.
 
 ## 5. Ekran Görüntüleri
-![Ana Ekran ve Not Ekleme](ekran1.png)
-![Filtreleme ve Dışa Aktarma](ekran2.png)
+![Ana Ekran ve Not Ekleme](ekran1.jpeg)
+![Filtreleme ve Dışa Aktarma](ekran2.jpeg)
 
 ## 6. Bilinen Sınırlamalar ve Geliştirme Notları
 - Uygulama Windows Forms tabanlı olduğu için yalnızca Windows işletim sistemlerinde masaüstü penceresi olarak çalışmaktadır.

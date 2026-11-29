@@ -1,3 +1,4 @@
+#nullable enable
 namespace YMH219_NotepadApp
 {
     partial class Form1
